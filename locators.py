@@ -12,28 +12,22 @@ class Locators:
     logo = (By.XPATH, ".//div[@class='AppHeader_header__logo__2D0X2']")
 
     # Кнопка перехода в раздел "Соусы"
-    sauces_button = (
-        By.CSS_SELECTOR,
-        "#root > div > main > section.BurgerIngredients_ingredients__1N8v2 > div:nth-child(2) > div:nth-child(2) > span"
-    )
+    sauces_button = (By.XPATH, ".//span[text()='Соусы']/parent::*")
 
-    # Раздел выбран
-    select_tab = (
-        By.CSS_SELECTOR,
-        "#root > div > main > section.BurgerIngredients_ingredients__1N8v2 > div:nth-child(2) > div.tab_tab__1SPyG.tab_tab_type_current__2BEPc.pt-4.pr-10.pb-4.pl-10.noselect > span",
-    )
+    # Раздел "Соусы"
+    select_sauces = (By.XPATH, ".//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Соусы']]")
 
     # Кнопка перехода в раздел "Булки"
-    bun_button = (
-        By.CSS_SELECTOR,
-        "#root > div > main > section.BurgerIngredients_ingredients__1N8v2 > div:nth-child(2) > div:nth-child(1) > span"
-    )
+    bun_button = (By.XPATH, ".//span[text()='Булки']/parent::*")
+
+    # Раздел "Булки"
+    select_ban = (By.XPATH, ".//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Булки']]")
 
     # Кнопка перехода в раздел "Начинки"
-    filling_button = (
-        By.CSS_SELECTOR,
-        "#root > div > main > section.BurgerIngredients_ingredients__1N8v2 > div:nth-child(2) > div:nth-child(3) > span"
-    )
+    filling_button = (By.XPATH, ".//span[text()='Начинки']/parent::*")
+
+    # Раздел "Начинки"
+    select_filling = (By.XPATH, ".//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Начинки']]")
 
     # Кнопка "Войти"
     enter_button = (By.XPATH, ".//button[text()='Войти']")
@@ -58,11 +52,6 @@ class Locators:
 
     # Сообщение "Некорректный пароль"
     error_message = (By.XPATH, "//*[contains(@class, 'input__error ')]")
-
-    # error_message_exist = (
-    #     By.XPATH,
-    #     ".//div[@class='Auth_login__3hAey']/p[@class='input__error text_type_main-default']"
-    # )
 
     # Кнопка выхода
     logout_button = (By.XPATH, ".//button[text()='Выход']")

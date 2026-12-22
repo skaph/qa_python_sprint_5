@@ -7,7 +7,7 @@ class TestConstructorContainer:
         """Проверка выбора раздела Соусы"""
         driver_login.find_element(*Locators.constructor_button).click()
         driver_login.find_element(*Locators.sauces_button).click()
-        select_sauces = driver_login.find_element(*Locators.select_tab)
+        select_sauces = driver_login.find_element(*Locators.select_sauces)
 
         assert select_sauces.text == 'Соусы'
 
@@ -15,7 +15,7 @@ class TestConstructorContainer:
         """Проверка выбора раздела Начинки"""
         driver_login.find_element(*Locators.constructor_button).click()
         driver_login.find_element(*Locators.filling_button).click()
-        select_filling = driver_login.find_element(*Locators.select_tab)
+        select_filling = driver_login.find_element(*Locators.select_filling)
 
         assert select_filling.text == 'Начинки'
 
@@ -24,6 +24,6 @@ class TestConstructorContainer:
         driver_login.find_element(*Locators.constructor_button).click()
         driver_login.find_element(*Locators.sauces_button).click()
         driver_login.find_element(*Locators.bun_button).click()
-        select_ban = driver_login.find_element(*Locators.select_tab)
+        select_ban = driver_login.find_element(*Locators.select_ban)
 
         assert select_ban.text == 'Булки'
